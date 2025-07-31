@@ -1,10 +1,11 @@
 package bpmn_engine
 
 import (
-	"github.com/pbinitiative/feel"
 	"strings"
 
-	"github.com/nitram509/lib-bpmn-engine/pkg/spec/BPMN20/extensions"
+	"github.com/pbinitiative/feel"
+
+	"github.com/solvasi/lib-bpmn-engine/pkg/spec/BPMN20/extensions"
 )
 
 func evaluateExpression(expression string, variableContext map[string]interface{}) (interface{}, error) {

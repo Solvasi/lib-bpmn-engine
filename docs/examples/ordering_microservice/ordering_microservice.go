@@ -2,8 +2,9 @@ package main
 
 import (
 	_ "embed"
-	"github.com/nitram509/lib-bpmn-engine/pkg/bpmn_engine"
 	"net/http"
+
+	"github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 )
 
 var bpmnEngine bpmn_engine.BpmnEngineState

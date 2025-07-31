@@ -3,7 +3,7 @@ package bpmn_engine
 import (
 	"time"
 
-	"github.com/nitram509/lib-bpmn-engine/pkg/spec/BPMN20"
+	"github.com/solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
 )
 
 type subProcessInfo struct {

@@ -1,8 +1,9 @@
 package bpmn_engine
 
 import (
-	"github.com/nitram509/lib-bpmn-engine/pkg/spec/BPMN20"
 	"time"
+
+	"github.com/solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
 )
 
 // FIXME: shall this be exported?

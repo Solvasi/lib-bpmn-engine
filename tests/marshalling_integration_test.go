@@ -2,12 +2,13 @@ package tests
 
 import (
 	_ "embed"
-	"github.com/corbym/gocrest/is"
-	"github.com/corbym/gocrest/then"
-	"github.com/nitram509/lib-bpmn-engine/pkg/bpmn_engine"
 	"os"
 	"path"
 	"testing"
+
+	"github.com/corbym/gocrest/is"
+	"github.com/corbym/gocrest/then"
+	"github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 )
 
 func Test_unmarshalled_v1_contains_all_fields(t *testing.T) {

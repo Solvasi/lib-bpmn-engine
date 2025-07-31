@@ -3,7 +3,7 @@ package bpmn_engine
 import (
 	"time"
 
-	"github.com/nitram509/lib-bpmn-engine/pkg/spec/BPMN20"
+	"github.com/solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
 )
 
 type job struct {
@@ -35,7 +35,7 @@ func (j job) Element() *BPMN20.BaseElement {
 func findOrCreateJob(jobs *[]*job, element *BPMN20.TaskElement, instance *processInstanceInfo, generateKey func() int64) *job {
 	be := (*element).(BPMN20.BaseElement)
 	for _, job := range *jobs {
-		if job.ElementId == be.GetId() {
+		if job.ElementId == be.GetId() && job.ProcessInstanceKey == instance.GetInstanceKey() {
 			return job
 		}
 	}

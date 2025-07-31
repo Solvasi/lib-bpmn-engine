@@ -5,8 +5,8 @@ import (
 	"sort"
 	"time"
 
-	"github.com/nitram509/lib-bpmn-engine/pkg/bpmn_engine/exporter"
-	"github.com/nitram509/lib-bpmn-engine/pkg/spec/BPMN20"
+	"github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine/exporter"
+	"github.com/solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
 )
 
 type BpmnEngine interface {
