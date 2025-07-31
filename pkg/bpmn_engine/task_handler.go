@@ -3,7 +3,7 @@ package bpmn_engine
 import (
 	"slices"
 
-	"github.com/solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
+	"github.com/Solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
 )
 
 type taskMatcher func(element *BPMN20.TaskElement) bool

@@ -1,6 +1,6 @@
 package bpmn_engine
 
-import "github.com/solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
+import "github.com/Solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
 
 func (state *BpmnEngineState) handleServiceTask(process BPMN20.ProcessElement, instance *processInstanceInfo, element *BPMN20.TaskElement) (bool, *job) {
 	job := findOrCreateJob(&state.jobs, element, instance, state.generateKey)

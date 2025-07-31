@@ -6,9 +6,9 @@ import (
 	"path"
 	"testing"
 
+	"github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 	"github.com/corbym/gocrest/is"
 	"github.com/corbym/gocrest/then"
-	"github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 )
 
 func Test_unmarshalled_v1_contains_all_fields(t *testing.T) {

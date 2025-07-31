@@ -1,4 +1,4 @@
-module github.com/solvasi/lib-bpmn-engine
+module github.com/Solvasi/lib-bpmn-engine
 
 go 1.23
 

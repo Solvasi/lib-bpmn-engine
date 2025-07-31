@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
+	"github.com/Solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
 )
 
 func (state *BpmnEngineState) handleIntermediateThrowEvent(process BPMN20.ProcessElement, instance *processInstanceInfo, ite BPMN20.TIntermediateThrowEvent, activity activity) (nextCommands []command) {

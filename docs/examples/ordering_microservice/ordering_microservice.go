@@ -4,7 +4,7 @@ import (
 	_ "embed"
 	"net/http"
 
-	"github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine"
+	"github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 )
 
 var bpmnEngine bpmn_engine.BpmnEngineState

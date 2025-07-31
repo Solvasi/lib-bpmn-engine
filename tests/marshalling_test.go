@@ -5,10 +5,10 @@ import (
 	"testing"
 	"time"
 
+	"github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 	"github.com/corbym/gocrest/has"
 	"github.com/corbym/gocrest/is"
 	"github.com/corbym/gocrest/then"
-	"github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 )
 
 type CallPath struct {

@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
+	bpmnEngineExporter "github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine/exporter"
 	"github.com/hazelcast/hazelcast-go-client"
-	bpmnEngineExporter "github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine/exporter"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/anypb"
 )

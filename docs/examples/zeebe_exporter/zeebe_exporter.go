@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 
+	"github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine"
+	"github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine/exporter/zeebe"
 	"github.com/hazelcast/hazelcast-go-client"
-	"github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine"
-	"github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine/exporter/zeebe"
 )
 
 func main() {

@@ -3,9 +3,9 @@ package zeebe
 import (
 	"testing"
 
+	"github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 	"github.com/corbym/gocrest/is"
 	"github.com/corbym/gocrest/then"
-	"github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 )
 
 var numberOfHazelcastSendToRingbufferCalls = 0

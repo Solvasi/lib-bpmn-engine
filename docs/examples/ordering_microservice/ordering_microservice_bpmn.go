@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine"
+	"github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 )
 
 func initBpmnEngine() {

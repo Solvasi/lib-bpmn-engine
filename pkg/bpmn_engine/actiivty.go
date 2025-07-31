@@ -3,7 +3,7 @@ package bpmn_engine
 import (
 	"slices"
 
-	"github.com/solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
+	"github.com/Solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
 )
 
 // ActivityState as per BPMN 2.0 spec, section 13.2.2 Activity, page 428, State diagram:

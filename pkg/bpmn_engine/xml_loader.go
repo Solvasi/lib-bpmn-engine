@@ -10,7 +10,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
+	"github.com/Solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
 )
 
 // LoadFromFile loads a given BPMN file by filename into the engine

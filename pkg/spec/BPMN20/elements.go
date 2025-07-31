@@ -1,6 +1,6 @@
 package BPMN20
 
-import "github.com/solvasi/lib-bpmn-engine/pkg/spec/BPMN20/extensions"
+import "github.com/Solvasi/lib-bpmn-engine/pkg/spec/BPMN20/extensions"
 
 type ElementType string
 type GatewayDirection string

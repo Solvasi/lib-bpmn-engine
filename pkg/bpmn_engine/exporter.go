@@ -1,8 +1,8 @@
 package bpmn_engine
 
 import (
-	"github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine/exporter"
-	"github.com/solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
+	"github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine/exporter"
+	"github.com/Solvasi/lib-bpmn-engine/pkg/spec/BPMN20"
 )
 
 // AddEventExporter registers an EventExporter instance

@@ -1,6 +1,6 @@
 package main
 
-import "github.com/solvasi/lib-bpmn-engine/pkg/bpmn_engine"
+import "github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 
 func main() {
 	bpmnEngine := bpmn_engine.New()
