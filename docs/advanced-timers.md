@@ -54,8 +54,9 @@ to check for active scheduled timer events.
 package main
 
 import (
-	"github.com/nitram509/lib-bpmn-engine/pkg/bpmn_engine"
 	"time"
+
+	"github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 )
 
 func main() {

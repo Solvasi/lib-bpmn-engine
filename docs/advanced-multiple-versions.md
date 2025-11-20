@@ -31,7 +31,7 @@ Hint: the handler will be called twice, since in v2, both service task have the 
 package main
 
 import (
-	"github.com/nitram509/lib-bpmn-engine/pkg/bpmn_engine"
+	"github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 )
 
 func main() {

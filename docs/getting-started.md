@@ -18,7 +18,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/nitram509/lib-bpmn-engine/pkg/bpmn_engine"
+	"github.com/Solvasi/lib-bpmn-engine/pkg/bpmn_engine"
 )
 
 func main() {
